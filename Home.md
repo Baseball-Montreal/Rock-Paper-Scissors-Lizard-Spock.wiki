@@ -12,7 +12,7 @@ Using the concepts of Object-Oriented-Programming (OOP) by creating classes and 
 
 (5 points): As a developer, I want to account for and handle bad user input, ensuring that any user input is validated and re-obtained if necessary.
 
-(10 points): As a developer, I want to **store all of the gesture options/choices in a List<T>.**
+(10 points): As a developer, I want to **_store all of the gesture options/choices in a List<T>._**
 
 (10 points): As a player, I want the correct player to win a given round based on the choices* made by each player.
 
