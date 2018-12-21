@@ -8,7 +8,7 @@ Using the concepts of Object-Oriented-Programming (OOP) by creating classes and 
 
 (5 points): As a developer, I want to make good, consistent commits.
 
-(15 points): As a developer, I want to find a way to properly incorporate inheritance into my game.
+(15 points): As a developer, I want to find a way to properly incorporate _**inheritance**_ into my game.
 
 (5 points): As a developer, I want to account for and handle bad user input, ensuring that any user input is validated and re-obtained if necessary.
 
