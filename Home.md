@@ -1,4 +1,6 @@
-![](https://i.pinimg.com/564x/12/93/62/12936216f0230830ae462c37f55b54f7.jpg)**Welcome to the Rock-Paper-Scissors-Lizard-Spock wiki!**
+![](https://i.pinimg.com/564x/12/93/62/12936216f0230830ae462c37f55b54f7.jpg)
+
+**Welcome to the Rock-Paper-Scissors-Lizard-Spock wiki!**
 
 **Rock Paper Scissors Lizard Spock User Stories**
 
