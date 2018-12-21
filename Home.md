@@ -1,4 +1,4 @@
-![](https://i.pinimg.com/1200x/12/93/62/12936216f0230830ae462c37f55b54f7.jpg)
+![](https://i.pinimg.com/300x/12/93/62/12936216f0230830ae462c37f55b54f7.jpg)
 
 **Welcome to the Rock-Paper-Scissors-Lizard-Spock wiki!**
 
