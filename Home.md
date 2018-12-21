@@ -1,4 +1,4 @@
-![](https://www.geekygags.com/uploads/5/6/9/4/56941919/3968619_orig.jpg)![]
+![](https://koshersamurai.files.wordpress.com/2012/02/rock-paper-scissors-lizard-spock1.jpg)
 
 **Welcome to the Rock-Paper-Scissors-Lizard-Spock wiki!**
 
