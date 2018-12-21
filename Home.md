@@ -1,4 +1,4 @@
-![](http://sheldoncooper.org/wp-content/uploads/rock-paper-scissors-lizard-spock.bmp)
+![](http://images4.fanpop.com/image/photos/15000000/Rock-Paper-Scissors-Lizard-Spock-the-big-bang-theory-15090520-500-400.jpg)
 
 **Welcome to the Rock-Paper-Scissors-Lizard-Spock wiki!**
 
