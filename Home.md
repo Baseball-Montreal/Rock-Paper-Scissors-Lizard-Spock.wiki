@@ -2,6 +2,8 @@
 
 **Welcome to the Rock-Paper-Scissors-Lizard-Spock wiki!**
 
+"Scissors cuts paper, paper covers rock, rock crushes lizard, lizard poisons Spock, Spock smashes scissors, scissors decapitates lizard, lizard eats paper, paper disproves Spock, Spock vaporizes rock, and as it always has, rock crushes scissors." Dr. Sheldon Cooper
+
 **Rock Paper Scissors Lizard Spock User Stories**
 
 Using the concepts of Object-Oriented-Programming (OOP) by creating classes and using objects (instances of those classes) to interact with each other, create a console version of the classic game Rock Paper Scissors Lizard Spock.
