@@ -1,4 +1,4 @@
-![](https://www.geekygags.com/uploads/5/6/9/4/56941919/3968619_orig.jpg)![](http://images4.fanpop.com/image/photos/15000000/Rock-Paper-Scissors-Lizard-Spock-the-big-bang-theory-15090520-500-400.jpg)
+![](https://www.geekygags.com/uploads/5/6/9/4/56941919/3968619_orig.jpg)![]
 
 **Welcome to the Rock-Paper-Scissors-Lizard-Spock wiki!**
 
